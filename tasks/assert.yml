@@ -44,7 +44,7 @@
     that:
       - openssh_syslog_facility is defined
       - openssh_syslog_facility is string
-      - openssh_syslog_facility in [ "DAEMON", "USER", "AUTH", "LOCAL0", "LOCAL1", "LOCAL2", "LOCAL3", "LOCAL4", "LOCAL5", "LOCAL6", "LOCAL7" ]
+      - openssh_syslog_facility in [ "DAEMON", "USER", "AUTH", "AUTHPRIV", "LOCAL0", "LOCAL1", "LOCAL2", "LOCAL3", "LOCAL4", "LOCAL5", "LOCAL6", "LOCAL7" ]
     quiet: true
 
 - name: assert | Test openssh_loglevel
