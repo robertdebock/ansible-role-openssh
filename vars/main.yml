@@ -28,7 +28,7 @@ openssh_service: "{{ _openssh_service[ansible_facts['distribution'] ~ '-' ~ ansi
 
 _openssh_template_src:
   Alpine: sshd_config_Alpine.j2
-  Archlinux: sshd_config_Debian.j2
+  Archlinux: sshd_config_Archlinux.j2
   Debian: sshd_config_Debian.j2
   Fedora: sshd_config_Fedora.j2
   RedHat-7: sshd_config_RedHat-7.j2
